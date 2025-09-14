@@ -1,0 +1,9 @@
+/* src/components/Footer.css */
+.footer {
+  background: #f8f8f8;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 16px;
+  color: #333;
+  border-top: 1px solid #ddd;
+}
